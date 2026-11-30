@@ -132,3 +132,4 @@ TEST_CASE("Normalize does nothing when stddev is zero", "[edge_case][normalize]"
     REQUIRE(s.data[1] == 5.0);
     REQUIRE(s.data[2] == 5.0);
 }
+// trigger
