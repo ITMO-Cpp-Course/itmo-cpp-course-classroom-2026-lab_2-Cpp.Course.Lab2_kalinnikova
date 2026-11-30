@@ -116,7 +116,7 @@ double mean(const MeasurementSeries& s)
         sum += s.data[i]; // прибавляем каждое число к сумме
     }
 
-    return sum / s.size; // делим сумму на количество элементов
+    return sum / static_cast<double>(s.size); // делим сумму на количество элементов
 }
 
 // Средневадратичное отклонение
@@ -136,8 +136,8 @@ double stddev(const MeasurementSeries& s)
         sum_sq += diff * diff;       // возводим в квадрат и добавляем к сумме
     }
 
-    double variance = sum_sq / s.size; // дисперсия (среднее квадратов)
-    return std::sqrt(variance);        // корень из дисперсии — это stddev
+    double variance = sum_sq / static_cast<double>(s.size); // дисперсия (среднее квадратов)
+    return std::sqrt(variance);                             // корень из дисперсии — это stddev
 }
 
 // Количество чисел, больше заданного порога
