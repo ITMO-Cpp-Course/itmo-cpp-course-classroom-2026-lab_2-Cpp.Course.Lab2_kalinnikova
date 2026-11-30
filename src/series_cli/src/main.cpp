@@ -52,7 +52,8 @@ int main(int argc, char** argv)
                 return 1;
             }
 
-            current_series = MeasurementSeries(n); // создали контейнер с местом на n чисел
+            current_series = MeasurementSeries(
+                static_cast<size_t>(n)); // создали контейнер с местом на n чисел (+ привели n к ожидаемому формату)
 
             for (size_t i = 0; i < current_series.size; ++i)
             {
